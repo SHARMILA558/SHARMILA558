@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋, I'm Sharmila Shaik
 
-<!--
-**SHARMILA558/SHARMILA558** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Tech Student (CSE - Data Science)
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer | Python Developer | Full Stack Developer | AI & Machine Learning Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Technical Skills
+
+- Python
+- SQL
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Django
+- Machine Learning
+- Power BI
+- Git & GitHub
+
+---
+
+## 🌟 Featured Projects
+
+- 🛒 ShopWave – MERN E-Commerce Store
+- 🤖 AI Chatbot using Django & Groq (LLaMA 3)
+- 📊 Customer Segmentation using K-Means Clustering
+- 🎯 AI Placement Assistant (In Progress)
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: sharmilasharmila1115@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/sharmila-shaik-677a762b9
+- 🐙 GitHub: https://github.com/SHARMILA558
+
+---
+
+⭐ Thank you for visiting my profile!
